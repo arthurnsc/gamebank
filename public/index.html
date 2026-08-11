@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <title>GameBank</title>
+</head>
+<body> 
+    <header>
+        <h1 id="gamebanktit">GameBank</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="avaliacoes.html">Minhas avaliações</a>
+            <a href="perfil.html" id="link-perfil">Perfil</a>
+            <a href="crud.html" id="link-crud" style="display:none">Cadastrar jogo</a>
+        </nav>
+        <div id="div-perfil">
+            <img id="fotoperfil" src="assets/images/foto_perfil.jpg" alt="Foto de perfil">
+            <button id="btn-logout" style="display:none">Sair</button>
+        </div>
+    </header>   
+    <main>
+        <section id="sec-destaque">
+            <div id="carrossel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner" id="carousel-inner"></div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carrossel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carrossel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+            </div>
+        </section>
+        <section>
+            <h2>Ultimos Jogos Adicionados</h2>
+            <div class="divultimosjogos" id="id-ultimosjogos">
+            </div>
+        </section>        
+        <section>
+            <h2>Ultimas Avaliações</h2>
+            <div class="divultimasavaliacoes" id="id-ultimasavaliacoes">
+            </div>
+        </section>
+    </main>
+    <footer>
+        <section id="sec-autor">
+            <img src="assets/images/avatar_autor.jpg" alt="Avatar do autor" id="foto-autor">
+            <p id="nome-autor">Arthur Nunes Cristóvão</p>
+            <div id="redes-sociais">
+                <p>Redes sociais:</p>
+                <a href="https://github.com/arthurnsc">
+                    <img src="assets/images/github.png" alt="Perfi Github">
+                </a>
+                <a href="https://linkedin.com/in/arthurnsc">
+                    <img src="assets/images/linkedin.png" alt="Perfil LinkedIn">
+                </a>
+                <a href="https://www.instagram.com/_arthurnunes/">
+                    <img src="assets/images/instagram.png" alt="Perfil Instagram">
+                </a>
+            </div>
+        </section>
+    </footer>
+    <script src="assets/scripts/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

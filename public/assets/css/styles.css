@@ -1,0 +1,282 @@
+/*-----header--------*/
+body{
+    background-color: #0d0d0d;
+    padding: 10px;
+    font-family: arial;
+}
+header h1{
+    color: #c026d3;
+    font-size: 40px;
+    padding-left: 40px;
+    text-align: left;
+}
+header{
+    position: relative;
+    margin-top: 25px;
+    border-radius: 15px;
+    border: solid 3px rgba(192, 38, 211, 0.4);
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+}
+header nav{
+    color: #c026d3;
+}
+nav{
+    font-size: 16pt;
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+#fotoperfil{
+    border-radius: 50%;
+    max-width: 70px;
+    margin-top: 11px;
+    margin-right: 20px;
+    border: solid 2px #c026d3;
+    display: block;
+}
+a{
+    text-decoration:underline;
+    font-weight: bold;
+}
+#btn-logout {
+  display: block;
+  margin-top: 8px;
+  background-color: transparent;
+  border: 1px solid rgba(192, 38, 211, 0.5);
+  color: #c026d3;
+  border-radius: 8px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 12px;
+  margin-left: 15px;
+  margin-bottom: 5px;
+}
+
+#btn-logout:hover {
+  background-color: rgba(192, 38, 211, 0.15);
+}
+/*----banner e destaques------*/
+
+#sec-destaque{
+    margin-top: 45px;
+    text-align: center;
+    color: #c026d3;
+    padding: 1px;
+    border-radius: 15px;
+}
+#destaques{
+    background:#1a1a1a;
+    border: 1px solid rgba(192, 38, 211, 0.3);
+    border-radius: 15px;
+    padding-bottom:20px
+}
+#destaques h3{
+    font-size: 30pt;
+    padding: 5px;
+    text-align: center
+}
+#destaques p{
+    font-size: 20pt
+}
+#destaques a{
+    font-size: 12pt;
+}
+
+
+
+
+
+
+
+/*------ULTIMOS ADICIONADOS------*/
+section h2{
+    font-size: 22pt;
+    margin-left: 10px;
+    color: #c026d3;
+    padding-top: 55px;
+    padding-bottom: 5px;
+}
+
+#id-ultimosjogos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px 10px;
+}
+
+.ultimosjogos{
+    width: 250px;
+    background-color: #1a1a1a;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid rgba(192, 38, 211, 0.3);
+}
+
+.ultimosjogos img{
+    border-radius: 15px;
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+}
+
+.puj{
+    font-size: 20px;
+    color: white;           
+    margin: 8px 0;
+}
+
+.ultimosjogos:hover{
+    transform: scale(1.02);
+    transition: 0.2s;
+}
+/*------ULTIMAS AVALIAÇÕES----------*/
+.divultimasavaliacoes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px 10px;
+}
+
+.divultimasavaliacoes article {
+    width: 250px;
+    background-color: #1a1a1a;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid rgba(192, 38, 211, 0.3);
+}
+
+.divultimasavaliacoes img{
+    border-radius: 15px;
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+}
+
+.pua{
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    margin: 8px 0;
+}
+#nome-jogo{
+    font-weight: bold;
+    font-size: 17pt;
+    color: rgb(255, 255, 255);
+}
+.ultimasAvaliacoes:hover{
+    transform: scale(1.02);
+    transition: 0.2s;
+}
+/*-----------footer------------*/
+footer {
+    background-color: #1a1a1a;
+    padding: 40px 20px 30px;
+    margin-top: 50px;
+    border-top: 1px solid #c026d3;
+    text-align: center;
+}
+#sec-autor {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+#foto-autor{   
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #444;
+    object-fit: cover;
+}
+#sec-autor p {
+    margin: 5px 0;
+    color: #ccc;
+}
+
+#nome-autor{   
+    font-size: 19pt;
+    font-weight: bold;
+    color: #fff;
+}
+#redes-sociais {
+    margin-top: 15px;
+}
+#redes-sociais p {
+    margin-bottom: 10px;
+    color: #aaa;
+    font-size: 13pt;
+}
+#redes-sociais img {
+    width: 40px;
+    height: 40px;
+}
+/*-----------botao favoritos-------*/
+.card-jogo,
+.ultimosjogos,
+.ultimasAvaliacoes {
+    position: relative;
+}
+
+.btn-fav {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border: none;
+    background: none;
+    padding: 0;
+    color: white;
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+}
+.btn-fav:hover {
+    transform: scale(1.15);
+}
+
+/* Responsivo */
+@media (max-width: 768px){
+    header{
+        flex-direction: column;
+        text-align: center;
+    }
+    nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+    section h2{
+        text-align: center;
+    }
+    #fotoperfil{
+        margin-left: 20px;
+        margin-bottom: 20px;
+    }
+    #gamebanktit{
+        margin-bottom: -5px;
+    }
+    header nav{
+        margin-top: 20px;
+        margin-bottom: 10px;
+    }
+    header h1{
+        padding-left: 0px;
+    }
+    #id-ultimosjogos, .divultimasavaliacoes {
+        gap: 20px;
+    }
+}

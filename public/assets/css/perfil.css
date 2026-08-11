@@ -1,0 +1,103 @@
+body{
+    background-color: #0d0d0d;
+    font-family:arial;
+    padding: 10px;
+}
+header{
+    margin-top: 25px;
+    border-radius: 15px;
+    border: solid 3px rgba(192, 38, 211, 0.4);
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+}
+header h1{
+    color: #c026d3;                   
+    font-size: 40px;
+    text-align: center;  
+    justify-content: left;
+}
+header{
+    margin-bottom: 80px;
+}
+nav{
+    color: #c026d3;
+    font-size: 16pt;
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+a{
+    text-decoration:underline;
+    font-weight: bold;
+}
+#sec-perfil{
+    color: white;
+    border: solid rgb(136, 22, 151);
+    margin: auto;
+    background-color: #1a1a1a;
+    padding: 30px;
+    max-width: 60%;
+    border-radius: 15px;
+}
+#div-foto{
+    padding-bottom:20px
+}
+#fotoperfil{
+    text-align: center;
+    border-radius: 50%;
+    margin-top: 11px;
+    border: solid 2px #c026d3;
+}
+main{
+    text-align: center;
+}
+#div-nome{
+    font-size: 25pt;
+    margin-top: -5px;
+    color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+#div-grafico {
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+}
+#div-grafico canvas {
+    max-width: 325px;
+    max-height: 325px;
+}
+#div-info {
+    margin-top: 55px;
+    color: white;
+    width: 800px;
+    font-size: 14pt;
+}
+#div-info p {
+    padding-top: 20px;
+}
+#jogos-preferidos{
+    padding-top: 60px;
+}
+#jogos-preferidos h3{
+    padding-top: 60px;
+    font-size: 20pt;
+}
+#div-preferidos{
+    padding-top: 15px;
+    display: flex;
+}
+#div-preferidos article img{
+    margin-left: 10px;
+    max-width: 90%;
+    border-radius: 15px;
+}
+#erro{
+    text-align: center;
+    margin: auto;
+    font-size: 15pt;
+}

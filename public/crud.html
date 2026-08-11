@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/crud.css">
+    <title>Cadastro de Jogos</title>
+</head>
+<body>
+    <header>
+        <h1 id="gamebanktit">GameBank</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="avaliacoes.html">Minhas avaliações</a>
+            <a href="perfil.html" id="link-perfil">Perfil</a>
+            <a href="crud.html" id="link-crud" style="display:none">Cadastrar jogo</a>
+        </nav>
+        <div>
+            <img id="fotoperfil" src="assets/images/foto_perfil.jpg" alt="Foto de perfil">
+        </div>
+    </header>
+    <main>
+        <section id="sec-crud">
+        <h2>Cadastrar novo jogo</h2>
+        <div id="div-input">
+            <label>Nome</label>
+            <input type="text" id="input-nome" placeholder="Nome do jogo">
+
+            <label>Desenvolvedor</label>
+            <input type="text" id="input-dev" placeholder="Nome do desenvolvedor">
+
+            <label>Gêneros (máx. 2, separados por vírgula)</label>
+            <input type="text" id="input-generos" placeholder="Ex: RPG, Ação">
+
+            <label>Plataformas</label>
+            <input type="text" id="input-plataformas" placeholder="Ex: PC, PS5, Xbox">
+
+            <label>Descrição</label>
+            <input type="text" id="input-descricao" placeholder="Descrição do jogo">
+
+            <label>Ano de lançamento</label>
+            <input type="number" id="input-lancamento" placeholder="Ex: 2023">
+
+            <label>URL da thumbnail</label>
+            <input type="text" id="input-thumbnail" placeholder="https://...">
+
+            <p id="msg-erro" style="color:red; display:none"></p>
+            <p id="msg-ok" style="color:green; display:none"></p>
+        </div>
+        <div id="div-btt">
+            <button id="btn-cadastrar-jogo">Cadastrar jogo</button>
+        </div>
+        </section>
+        <section id="sec-tabela"></section>
+    </main>
+
+    <script src="assets/scripts/app.js"></script>
+    <script src="assets/scripts/crud.js"></script>
+</body>
+</html>

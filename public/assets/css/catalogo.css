@@ -1,0 +1,134 @@
+body{
+    background-color: #0d0d0d;
+    font-family:arial;
+    padding: 10px;
+}
+header{
+    margin-top: 25px;
+    border-radius: 15px;
+    border: solid 3px rgba(192, 38, 211, 0.4);
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+}
+header h1{
+    color: #c026d3;      
+    font-size: 40px;
+    text-align: center;  
+    justify-content: left;
+}
+header{
+    margin-bottom: 80px;
+}
+nav{
+    color: #c026d3;
+    font-size: 16pt;
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+a{
+    text-decoration:underline;
+    font-weight: bold;
+}
+h2, p{
+    text-align: center;
+    color: #c026d3;
+}
+h2{
+    font-size: 30pt;
+}
+#fotoperfil{
+    border-radius: 50%;
+    max-width: 70px;
+    margin-top: 11px;
+    margin-right: 20px;
+    border: solid 2px #c026d3;
+}
+#div-jogos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px 10px;
+}
+.card-jogo{
+    width: 225px;
+    background-color: #1a1a1a;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid rgba(192, 38, 211, 0.3);
+}
+.card-jogo img{
+    border-radius: 15px;
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+}
+.card-jogo p{
+    font-size: 16px;
+    color: white;           
+    margin: 8px 0;
+}
+.card-jogo:hover{
+    transform: scale(1.02);
+    transition: 0.2s;
+}
+.card-jogo h3{
+    font-size: 17pt;
+    color: rgb(255, 255, 255);
+}
+.card-jogo a{
+    text-decoration: none;
+    font-weight: normal;  
+}
+main form{
+    display: flex;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+form input{
+    background: #1a1a1a;
+    font-size: 16px;
+    width: 100%;
+    max-width: 300px;
+    border-radius: 20px;
+    border: 2px solid rgba(192, 38, 211, 0.5);
+    color: #ffffff;
+}
+input::placeholder{
+    font-size: 18px;
+    text-align: center;
+    color: rgba(192, 38, 211, 0.7);
+}
+.card-jogo {
+    position: relative;
+}
+
+.btn-fav {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border: none;
+    background: none;
+    padding: 0;
+    color: white;
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.btn-fav:hover {
+    transform: scale(1.15);
+}

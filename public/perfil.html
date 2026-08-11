@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="assets/css/perfil.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1 id="gamebanktit">GameBank</h1>
+        <h1>Perfil</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="avaliacoes.html">Minhas avaliações</a>
+            <a href="perfil.html">Perfil</a>
+            <a href="crud.html" id="link-crud" style="display:none">Cadastrar jogo</a>
+        </nav>
+    </header>
+    <main>
+        <section id="sec-perfil">
+            <div id="div-foto">
+                <img src="assets/images/foto_perfil.jpg" alt="Foto de perfil" id="fotoperfil">
+            </div>
+            <div id="div-nome"></div>
+            <div id="div-grafico">
+                <canvas id="myChart" title="Gêneros mais avaliados"></canvas>
+                <canvas id="myChart2" title="Desenvolvedoras mais avaliadas"></canvas>
+                <div id="div-info">
+                </div>
+            </div>
+            <div id="jogos-preferidos">
+                <h3>Top 4 jogos</h3>
+                <div id="div-preferidos">
+                    <article class="card-jogo">
+                    </article>
+                    <article class="card-jogo">
+                    </article>
+                    <article class="card-jogo">
+                    </article>
+                    <article class="card-jogo">
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="assets/scripts/app.js"></script>
+</body>
+</html>

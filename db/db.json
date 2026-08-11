@@ -1,0 +1,2459 @@
+{
+  "usuarios": [
+    {
+      "nome": "Administrador",
+      "email": "adm@gamebank.com",
+      "senha": "123",
+      "admin": true,
+      "favoritos": [],
+      "avaliacoes": [],
+      "id": "CTeRplw9oLc"
+    },
+    {
+      "nome": "Usuário ",
+      "email": "usuario@gamebank.com",
+      "senha": "123",
+      "admin": false,
+      "favoritos": [
+        "21",
+        "1",
+        "2"
+      ],
+      "avaliacoes": [
+        {
+          "jogoId": "3",
+          "nota": 9
+        },
+        {
+          "jogoId": "1",
+          "nota": 9.6
+        },
+        {
+          "jogoId": "2",
+          "nota": 9.7
+        },
+        {
+          "jogoId": "21",
+          "nota": 9.4
+        },
+        {
+          "jogoId": "22",
+          "nota": 8
+        },
+        {
+          "jogoId": "23",
+          "nota": 7
+        },
+        {
+          "jogoId": "128",
+          "nota": 5
+        }
+      ],
+      "id": "KxFa75wuwYs"
+    }
+  ],
+  "jogos": [
+    {
+      "id": "1",
+      "nome": "Rocket League",
+      "desenvolvedor": "Psyonix",
+      "genero": [
+        "Esporte",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch",
+      "lancamento": "2015",
+      "avaliado": false,
+      "descricao": "Futebol com carros turbinados em partidas de alta habilidade.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/e4e4005042cf598805d581754fe9256f.jpg",
+      "destaque": false
+    },
+    {
+      "id": "2",
+      "nome": "Minecraft",
+      "desenvolvedor": "Mojang Studios",
+      "genero": [
+        "Sandbox",
+        "Sobrevivência"
+      ],
+      "plataformas": "PC, Mobile, PS4, Xbox, Nintendo Switch",
+      "lancamento": "2011",
+      "avaliado": false,
+      "descricao": "Construa, explore e sobreviva em um mundo gerado proceduralmente de blocos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/a73027901f88055aaa0fd1a9e25d36c7.jpg",
+      "destaque": true
+    },
+    {
+      "id": "3",
+      "nome": "Tomb Raider",
+      "desenvolvedor": "Crystal Dynamics",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, Xbox One",
+      "lancamento": "2013",
+      "avaliado": false,
+      "descricao": "A origem de Lara Croft em uma ilha cheia de perigos e mistérios.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/87368138229b6995db6b5c482f90a5bf.jpg",
+      "destaque": false
+    },
+    {
+      "id": "4",
+      "nome": "The Witcher 3",
+      "desenvolvedor": "CD Projekt Red",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch",
+      "lancamento": "2015",
+      "avaliado": false,
+      "descricao": "RPG de mundo aberto épico com escolhas morais e combate dinâmico.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/2f87d717bf556321774d1b4975d2e1c1.jpg",
+      "destaque": false
+    },
+    {
+      "id": "5",
+      "nome": "Valorant",
+      "desenvolvedor": "Riot Games",
+      "genero": [
+        "FPS",
+        "Tático"
+      ],
+      "plataformas": "PC",
+      "lancamento": "2020",
+      "avaliado": false,
+      "descricao": "Shooter tático 5v5 com agentes que possuem habilidades únicas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/9edb6b9b7fc3b263b86740c635839dc4.jpg",
+      "destaque": false
+    },
+    {
+      "id": "6",
+      "nome": "Elden Ring",
+      "desenvolvedor": "FromSoftware",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox",
+      "lancamento": "2022",
+      "avaliado": false,
+      "descricao": "Um épico de fantasia sombria com mundo aberto gigantesco e combate desafiador.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/a0abf0396a718b8982fce0b80181d8cb.jpg",
+      "destaque": false
+    },
+    {
+      "id": "7",
+      "nome": "Red Dead Redemption 2",
+      "desenvolvedor": "Rockstar Games",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, Xbox",
+      "lancamento": "2018",
+      "avaliado": false,
+      "descricao": "Uma história imersiva no Velho Oeste com mundo aberto extremamente detalhado.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/3940304b536796dcc176aa83203a3955.jpg",
+      "destaque": true
+    },
+    {
+      "id": "8",
+      "nome": "God of War",
+      "desenvolvedor": "Santa Monica Studio",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, PS5",
+      "lancamento": "2018",
+      "avaliado": false,
+      "descricao": "Kratos e Atreus em uma jornada emocional pelos reinos nórdicos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/5855660034a74cfe0e5fc8d57d17f4ac.jpg",
+      "destaque": true
+    },
+    {
+      "id": "9",
+      "nome": "Cyberpunk 2077",
+      "desenvolvedor": "CD Projekt Red",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS5, Xbox",
+      "lancamento": "2020",
+      "avaliado": false,
+      "descricao": "Aventura futurista em Night City com escolhas que mudam o destino.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/055c25fa28c4eb8c6bb0672e557eef80.jpg",
+      "destaque": false
+    },
+    {
+      "id": "10",
+      "nome": "Stardew Valley",
+      "desenvolvedor": "ConcernedApe",
+      "genero": [
+        "Simulação",
+        "RPG"
+      ],
+      "plataformas": "PC, Mobile, PS4, Xbox, Nintendo Switch",
+      "lancamento": "2016",
+      "avaliado": false,
+      "descricao": "Escape da vida urbana e construa sua vida ideal em um vale tranquilo.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/996e24639b91722571c81723760023e0.jpg",
+      "destaque": false
+    },
+    {
+      "id": "11",
+      "nome": "Grand Theft Auto V",
+      "desenvolvedor": "Rockstar Games",
+      "genero": [
+        "Ação",
+        "Mundo Aberto"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox",
+      "lancamento": "2013",
+      "avaliado": false,
+      "descricao": "Mundo aberto gigantesco em Los Santos com três protagonistas jogáveis.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/c255cc8c8622d97196866fd3fb955dce.jpg",
+      "destaque": true
+    },
+    {
+      "id": "12",
+      "nome": "The Last of Us",
+      "desenvolvedor": "Naughty Dog",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, PS5",
+      "lancamento": "2013",
+      "avaliado": false,
+      "descricao": "Jornada emocionante de sobrevivência em um mundo pós-apocalíptico.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/849d7b8124e44421cf640466299db4dc.jpg",
+      "destaque": false
+    },
+    {
+      "id": "13",
+      "nome": "Dark Souls III",
+      "desenvolvedor": "FromSoftware",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, Xbox One",
+      "lancamento": "2016",
+      "avaliado": false,
+      "descricao": "RPG de ação desafiador com combate preciso e mundo interconectado.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/9085f5ef67f2f7f0f38e869ffb5016a1.jpg",
+      "destaque": false
+    },
+    {
+      "id": "14",
+      "nome": "Hollow Knight",
+      "desenvolvedor": "Team Cherry",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, Xbox, Nintendo Switch",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "Metroidvania desafiador em um reino subterrâneo de insetos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/d18c832e8c956b4ef8b92862e6bf470d.jpg",
+      "destaque": false
+    },
+    {
+      "id": "15",
+      "nome": "Hades",
+      "desenvolvedor": "Supergiant Games",
+      "genero": [
+        "Ação",
+        "Roguelike"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch",
+      "lancamento": "2020",
+      "avaliado": false,
+      "descricao": "Dungeon crawler roguelike com narrativa envolvente na mitologia grega.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/bfe339860b048949369fc6945cea504d.jpg",
+      "destaque": false
+    },
+    {
+      "id": "16",
+      "nome": "Sekiro: Shadows Die Twice",
+      "desenvolvedor": "FromSoftware",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, Xbox One",
+      "lancamento": "2019",
+      "avaliado": false,
+      "descricao": "Samurai luta pela sobrevivência no Japão feudal em combate frenético.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/324fd03958724e32847aa8b8e35b511f.jpg",
+      "destaque": false
+    },
+    {
+      "id": "17",
+      "nome": "Celeste",
+      "desenvolvedor": "Maddy Makes Games",
+      "genero": [
+        "Plataforma",
+        "Indie"
+      ],
+      "plataformas": "PC, PS4, Xbox, Nintendo Switch",
+      "lancamento": "2018",
+      "avaliado": false,
+      "descricao": "Plataforma preciso e emocionante sobre escalar uma montanha e superar limites.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/8c433a09bd26b943147c4d9bacb15efc.jpg",
+      "destaque": false
+    },
+    {
+      "id": "18",
+      "nome": "Resident Evil 4",
+      "desenvolvedor": "Capcom",
+      "genero": [
+        "Ação",
+        "Survival Horror"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox",
+      "lancamento": "2023",
+      "avaliado": false,
+      "descricao": "Remake do clássico survival horror com Leon Kennedy em missão na Europa.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/ba4cb22697b5f939157b0f9f6e2e39ca.jpg",
+      "destaque": false
+    },
+    {
+      "id": "19",
+      "nome": "Ori and the Will of the Wisps",
+      "desenvolvedor": "Moon Studios",
+      "genero": [
+        "Plataforma",
+        "Aventura"
+      ],
+      "plataformas": "PC, Xbox, Nintendo Switch",
+      "lancamento": "2020",
+      "avaliado": false,
+      "descricao": "Metroidvania lindo e emocional com combate fluido e mundo vivo.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/7cd613b5798d0c540ba064c5f7ecc386.jpg",
+      "destaque": false
+    },
+    {
+      "id": "20",
+      "nome": "Cuphead",
+      "desenvolvedor": "Studio MDHR",
+      "genero": [
+        "Ação",
+        "Plataforma"
+      ],
+      "plataformas": "PC, PS4, Xbox, Nintendo Switch",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "Run and gun desafiador com visual inspirado em desenhos animados dos anos 30.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/25dcf1554f13c36b512dfe907acc77d3.jpg",
+      "destaque": false
+    },
+    {
+      "id": "21",
+      "nome": "Dead by Daylight",
+      "desenvolvedor": "Behaviour Interactive",
+      "genero": [
+        "Survival Horror",
+        "Multijogador"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch, Mobile",
+      "lancamento": "2016",
+      "avaliado": false,
+      "descricao": "Jogo assimétrico de sobrevivência onde um assassino caça quatro sobreviventes.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/e094a58c3495647287f75da5f6a7f6f3.jpg",
+      "destaque": false
+    },
+    {
+      "id": "22",
+      "nome": "Clash Royale",
+      "desenvolvedor": "Supercell",
+      "genero": [
+        "Estratégia",
+        "Card Game"
+      ],
+      "plataformas": "Mobile",
+      "lancamento": "2016",
+      "avaliado": false,
+      "descricao": "Jogo de cartas em tempo real onde você destrói as torres do adversário.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/68dba3982c7cec03e1b15f8e5786cf4e.jpg",
+      "destaque": false
+    },
+    {
+      "id": "23",
+      "nome": "Hay Day",
+      "desenvolvedor": "Supercell",
+      "genero": [
+        "Simulação",
+        "Casual"
+      ],
+      "plataformas": "Mobile",
+      "lancamento": "2012",
+      "avaliado": false,
+      "descricao": "Gerencie sua fazenda, cultive plantações e troque produtos com vizinhos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/47fd1fcde46f2e400bb2c84a1240b3c5.jpg",
+      "destaque": false
+    },
+    {
+      "id": "24",
+      "nome": "Among Us",
+      "desenvolvedor": "InnerSloth",
+      "genero": [
+        "Multijogador",
+        "Casual"
+      ],
+      "plataformas": "PC, Mobile, Nintendo Switch, PS4, Xbox",
+      "lancamento": "2018",
+      "avaliado": false,
+      "descricao": "Encontre o impostor entre a tripulação antes que ele elimine todos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/42acab51cf2973d1b174ec59f11c9795.jpg",
+      "destaque": false
+    },
+    {
+      "id": "25",
+      "nome": "The Sims 4",
+      "desenvolvedor": "Maxis",
+      "genero": [
+        "Simulação",
+        "Casual"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox",
+      "lancamento": "2014",
+      "avaliado": false,
+      "descricao": "Crie e controle pessoas virtuais, construa casas e viva histórias únicas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/aeb677b971d71e2c19ebd36fdbd839e9.jpg",
+      "destaque": false
+    },
+    {
+      "id": "26",
+      "nome": "League of Legends",
+      "desenvolvedor": "Riot Games",
+      "genero": [
+        "MOBA",
+        "Estratégia"
+      ],
+      "plataformas": "PC",
+      "lancamento": "2009",
+      "avaliado": false,
+      "descricao": "MOBA competitivo 5v5 com centenas de campeões e partidas estratégicas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/cf29ee336b07c0572c810f62f5543525.jpg",
+      "destaque": false
+    },
+    {
+      "id": "27",
+      "nome": "Fortnite",
+      "desenvolvedor": "Epic Games",
+      "genero": [
+        "Battle Royale",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch, Mobile",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "Battle royale com construção onde 100 jogadores disputam a última eliminação.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/6c4d541fc68d426aa028bc05f38164d1.jpg",
+      "destaque": false
+    },
+    {
+      "id": "28",
+      "nome": "FIFA 23",
+      "desenvolvedor": "EA Sports",
+      "genero": [
+        "Esporte",
+        "Simulação"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch",
+      "lancamento": "2022",
+      "avaliado": false,
+      "descricao": "Simulação de futebol com licenças oficiais de times e campeonatos do mundo todo.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/19c054c2532d0e05cbd4451ae32b43cd.jpg",
+      "destaque": false
+    },
+    {
+      "id": "29",
+      "nome": "Call of Duty: Warzone",
+      "desenvolvedor": "Infinity Ward",
+      "genero": [
+        "FPS",
+        "Battle Royale"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox",
+      "lancamento": "2020",
+      "avaliado": false,
+      "descricao": "Battle royale tático de tiro em primeira pessoa com mecânicas militares realistas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/da12a36a0a1fc7cf0d4142aae11e3349.jpg",
+      "destaque": false
+    },
+    {
+      "id": "30",
+      "nome": "Apex Legends",
+      "desenvolvedor": "Respawn Entertainment",
+      "genero": [
+        "FPS",
+        "Battle Royale"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch, Mobile",
+      "lancamento": "2019",
+      "avaliado": false,
+      "descricao": "Battle royale com legends únicos e habilidades especiais em times de três.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/0d7a3aef18b1eb97e70a5148e2a2646f.jpg",
+      "destaque": false
+    },
+    {
+      "id": "31",
+      "nome": "Overwatch 2",
+      "desenvolvedor": "Blizzard Entertainment",
+      "genero": [
+        "FPS",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch",
+      "lancamento": "2022",
+      "avaliado": false,
+      "descricao": "Shooter de heróis 5v5 com habilidades únicas e modos de jogo variados.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/1f866a4d80ffe25a0f62eaab16f7d59d.jpg",
+      "destaque": false
+    },
+    {
+      "id": "32",
+      "nome": "Terraria",
+      "desenvolvedor": "Re-Logic",
+      "genero": [
+        "Sandbox",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, Xbox, Nintendo Switch, Mobile",
+      "lancamento": "2011",
+      "avaliado": false,
+      "descricao": "Explore, construa e lute em um mundo 2D cheio de segredos e chefes épicos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/9bc661e8362657d8cbbe4bb41d17c7f3.jpg",
+      "destaque": false
+    },
+    {
+      "id": "33",
+      "nome": "Genshin Impact",
+      "desenvolvedor": "miHoYo",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, PS5, Mobile",
+      "lancamento": "2020",
+      "avaliado": false,
+      "descricao": "RPG de mundo aberto com personagens colecionáveis e combate elemental.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/128c4e5468edba9fb15b643d4c71dca2.jpg",
+      "destaque": false
+    },
+    {
+      "id": "34",
+      "nome": "Dota 2",
+      "desenvolvedor": "Valve",
+      "genero": [
+        "MOBA",
+        "Estratégia"
+      ],
+      "plataformas": "PC",
+      "lancamento": "2013",
+      "avaliado": false,
+      "descricao": "MOBA competitivo complexo com mais de 120 heróis e partidas intensas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/cd94516dfa071f5f8b6b4eb4e24271e6.png",
+      "destaque": false
+    },
+    {
+      "id": "35",
+      "nome": "Counter-Strike 2",
+      "desenvolvedor": "Valve",
+      "genero": [
+        "FPS",
+        "Tático"
+      ],
+      "plataformas": "PC",
+      "lancamento": "2023",
+      "avaliado": false,
+      "descricao": "O clássico shooter tático renovado com gráficos e física aprimorados.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/0662aa1719017e0efa5fa8daf0880c6e.jpg",
+      "destaque": false
+    },
+    {
+      "id": "36",
+      "nome": "Pokémon Sword",
+      "desenvolvedor": "Game Freak",
+      "genero": [
+        "RPG",
+        "Aventura"
+      ],
+      "plataformas": "Nintendo Switch",
+      "lancamento": "2019",
+      "avaliado": false,
+      "descricao": "Capture e treine Pokémon na região de Galar em uma nova aventura.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/7acceae20211015bbb1825f59a593858.jpg",
+      "destaque": false
+    },
+    {
+      "id": "37",
+      "nome": "Animal Crossing: New Horizons",
+      "desenvolvedor": "Nintendo",
+      "genero": [
+        "Simulação",
+        "Casual"
+      ],
+      "plataformas": "Nintendo Switch",
+      "lancamento": "2020",
+      "avaliado": false,
+      "descricao": "Monte sua ilha paradisíaca, faça amigos e desfrute do ritmo tranquilo da vida.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/078d2a1275f0d53cda67d165440aeb50.jpg",
+      "destaque": false
+    },
+    {
+      "id": "38",
+      "nome": "The Legend of Zelda: Breath of the Wild",
+      "desenvolvedor": "Nintendo",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "Nintendo Switch",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "Explore Hyrule livremente em um dos melhores jogos de mundo aberto já feitos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/121b81f7d167ca2c24fdab4f044048f8.jpg",
+      "destaque": false
+    },
+    {
+      "id": "39",
+      "nome": "Super Mario Odyssey",
+      "desenvolvedor": "Nintendo",
+      "genero": [
+        "Plataforma",
+        "Aventura"
+      ],
+      "plataformas": "Nintendo Switch",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "Mario viaja por reinos coloridos usando seu chapéu Cappy para capturar inimigos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/505870c8848f2d550944bf64008c9472.jpg",
+      "destaque": false
+    },
+    {
+      "id": "40",
+      "nome": "Mortal Kombat 11",
+      "desenvolvedor": "NetherRealm Studios",
+      "genero": [
+        "Luta",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch",
+      "lancamento": "2019",
+      "avaliado": false,
+      "descricao": "Luta visceral com golpes brutais e fatalities icônicos em combates 1v1.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/f5abc7fcdd987624ff7fef593ca768c0.jpg",
+      "destaque": false
+    },
+    {
+      "id": "41",
+      "nome": "Street Fighter 6",
+      "desenvolvedor": "Capcom",
+      "genero": [
+        "Luta",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox",
+      "lancamento": "2023",
+      "avaliado": false,
+      "descricao": "O rei dos jogos de luta retorna com novo sistema de batalha e modo mundo aberto.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/e77f93582920dd4f7c42d5e8dfb5a07e.jpg",
+      "destaque": false
+    },
+    {
+      "id": "42",
+      "nome": "Diablo IV",
+      "desenvolvedor": "Blizzard Entertainment",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox",
+      "lancamento": "2023",
+      "avaliado": false,
+      "descricao": "Mergulhe no sombrio mundo de Sanctuário e enfrente a filha do ódio, Lilith.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/71c46aef15c9997a5bd7e70b65a720dd.jpg",
+      "destaque": false
+    },
+    {
+      "id": "43",
+      "nome": "Doki Doki Literature Club!",
+      "desenvolvedor": "Team Salvato",
+      "genero": [
+        "Visual Novel",
+        "Terror Psicológico"
+      ],
+      "plataformas": "PC",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "Visual novel que começa como um romance leve, mas evolui para uma experiência de terror psicológico com reviravoltas inesperadas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/ccbd763a1878b3948a85509ff0982566.jpg",
+      "destaque": false
+    },
+    {
+      "id": "44",
+      "nome": "Spiderman 2",
+      "desenvolvedor": "Insomniac Games",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "PS5",
+      "lancamento": "2023",
+      "avaliado": false,
+      "descricao": "Peter Parker e Miles Morales enfrentam Venom em Nova York com novas habilidades.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/2572510b22e85f491270becf2fc166f7.jpg",
+      "destaque": false
+    },
+    {
+      "id": "45",
+      "nome": "Hogwarts Legacy",
+      "desenvolvedor": "Avalanche Software",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch",
+      "lancamento": "2023",
+      "avaliado": false,
+      "descricao": "Explore Hogwarts no século XIX, aprenda feitiços e descubra segredos mágicos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/6a88e8216b7627c700d928f1344e2270.jpg",
+      "destaque": false
+    },
+    {
+      "id": "46",
+      "nome": "Need for Speed: Most Wanted",
+      "desenvolvedor": "EA Games",
+      "genero": [
+        "Corrida",
+        "Ação"
+      ],
+      "plataformas": "PC, PS2, PS3, Xbox, Xbox 360",
+      "lancamento": "2005",
+      "avaliado": false,
+      "descricao": "Fuja da polícia e suba no ranking dos corredores mais procurados da cidade.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/62ab1459619f8849f1a52108088545f6.jpg",
+      "destaque": false
+    },
+    {
+      "id": "47",
+      "nome": "Gran Turismo 7",
+      "desenvolvedor": "Polyphony Digital",
+      "genero": [
+        "Corrida",
+        "Simulação"
+      ],
+      "plataformas": "PS4, PS5",
+      "lancamento": "2022",
+      "avaliado": false,
+      "descricao": "Simulador de corrida com centenas de carros licenciados e pistas reais.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/00cdbd4c5ac2a3510eed9336cf0447b8.jpg",
+      "destaque": false
+    },
+    {
+      "id": "48",
+      "nome": "Crash Bandicoot N. Sane Trilogy",
+      "desenvolvedor": "Vicarious Visions",
+      "genero": [
+        "Plataforma",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, Xbox, Nintendo Switch",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "Remasterização dos três clássicos do Crash Bandicoot com visual moderno.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/b646ea54ac79ecccad02e1948a721369.jpg",
+      "destaque": false
+    },
+    {
+      "id": "49",
+      "nome": "Spyro Reignited Trilogy",
+      "desenvolvedor": "Toys for Bob",
+      "genero": [
+        "Plataforma",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, Xbox, Nintendo Switch",
+      "lancamento": "2018",
+      "avaliado": false,
+      "descricao": "Os três jogos clássicos do dragão Spyro remasterizados com gráficos encantadores.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/5405a1d22f0357aa8038e6ec0c8e69e0.jpg",
+      "destaque": false
+    },
+    {
+      "id": "50",
+      "nome": "Pac-Man",
+      "desenvolvedor": "Namco",
+      "genero": [
+        "Arcade",
+        "Casual"
+      ],
+      "plataformas": "Arcade, PC, Mobile, Nintendo Switch",
+      "lancamento": "1980",
+      "avaliado": false,
+      "descricao": "O clássico atemporal onde você come pontos e foge dos fantasmas pelo labirinto.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/8483b3a2bdad04d76a370657ccde2675.jpg",
+      "destaque": false
+    },
+    {
+      "id": "51",
+      "nome": "Space Invaders",
+      "desenvolvedor": "Taito",
+      "genero": [
+        "Arcade",
+        "Shooter"
+      ],
+      "plataformas": "Arcade, PC, Mobile",
+      "lancamento": "1978",
+      "avaliado": false,
+      "descricao": "Defenda a Terra destruindo ondas de alienígenas no clássico que definiu os shooters.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/85c87b5fc47e29f5041111763c19fc1e.jpg",
+      "destaque": false
+    },
+    {
+      "id": "52",
+      "nome": "Friday Night Funkin'",
+      "desenvolvedor": "The Funkin' Crew",
+      "genero": [
+        "Ritmo",
+        "Indie"
+      ],
+      "plataformas": "PC, Web",
+      "lancamento": "2020",
+      "avaliado": false,
+      "descricao": "Jogo de ritmo onde você enfrenta oponentes em batalhas musicais pressionando teclas no tempo da música para conquistar sua namorada.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/3a6b5585f0f4ad5bac0feaac6d1d02c8.jpg",
+      "destaque": false
+    },
+    {
+      "id": "53",
+      "nome": "Sonic the Hedgehog",
+      "desenvolvedor": "Sega",
+      "genero": [
+        "Plataforma",
+        "Ação"
+      ],
+      "plataformas": "Mega Drive, PC, Mobile, Nintendo Switch",
+      "lancamento": "1991",
+      "avaliado": false,
+      "descricao": "O ouriço mais veloz do mundo corre por fases coloridas para deter o Dr. Eggman.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/b0b00b17faeeefd1680c86db2a1bf8c6.jpg",
+      "destaque": false
+    },
+    {
+      "id": "54",
+      "nome": "Super Mario Bros",
+      "desenvolvedor": "Nintendo",
+      "genero": [
+        "Plataforma",
+        "Aventura"
+      ],
+      "plataformas": "NES, PC, Mobile, Nintendo Switch",
+      "lancamento": "1985",
+      "avaliado": false,
+      "descricao": "O encanador mais famoso do mundo salta por fases para salvar a Princesa Peach.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/75f29e87a3923053bde594667a5e33d3.jpg",
+      "destaque": false
+    },
+    {
+      "id": "55",
+      "nome": "Half-Life 2",
+      "desenvolvedor": "Valve",
+      "genero": [
+        "FPS",
+        "Ação"
+      ],
+      "plataformas": "PC",
+      "lancamento": "2004",
+      "avaliado": false,
+      "descricao": "Gordon Freeman luta contra a invasão Combine em um dos maiores FPS da história.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/58df6629cddf7595b29c6069414583a1.jpg",
+      "destaque": false
+    },
+    {
+      "id": "56",
+      "nome": "Portal 2",
+      "desenvolvedor": "Valve",
+      "genero": [
+        "Puzzle",
+        "Ação"
+      ],
+      "plataformas": "PC, PS3, Xbox 360",
+      "lancamento": "2011",
+      "avaliado": false,
+      "descricao": "Resolva puzzles usando portais em uma das experiências mais criativas dos games.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/9ebc0e97da8e0e5083fea7203f194d2b.jpg",
+      "destaque": false
+    },
+    {
+      "id": "57",
+      "nome": "Bioshock Infinite",
+      "desenvolvedor": "Irrational Games",
+      "genero": [
+        "FPS",
+        "Ação"
+      ],
+      "plataformas": "PC, PS3, Xbox 360",
+      "lancamento": "2013",
+      "avaliado": false,
+      "descricao": "Explore a cidade flutuante de Columbia em um shooter com narrativa memorável.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/b937a56ac2082006f7b0a40ab60fe958.jpg",
+      "destaque": false
+    },
+    {
+      "id": "58",
+      "nome": "Mass Effect 2",
+      "desenvolvedor": "BioWare",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS3, Xbox 360",
+      "lancamento": "2010",
+      "avaliado": false,
+      "descricao": "Shepard monta um time de elite para uma missão suicida em uma galáxia em guerra.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/f56766ef62b1d6867e6ace4bfc82c82e.jpg",
+      "destaque": false
+    },
+    {
+      "id": "59",
+      "nome": "Dragon Age: Origins",
+      "desenvolvedor": "BioWare",
+      "genero": [
+        "RPG",
+        "Estratégia"
+      ],
+      "plataformas": "PC, PS3, Xbox 360",
+      "lancamento": "2009",
+      "avaliado": false,
+      "descricao": "RPG épico de fantasia com escolhas morais profundas e combate tático.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/202712c96eef8d96aefae885bd6f20ea.jpg",
+      "destaque": false
+    },
+    {
+      "id": "60",
+      "nome": "Skyrim",
+      "desenvolvedor": "Bethesda",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS3, PS4, Xbox 360, Xbox, Nintendo Switch",
+      "lancamento": "2011",
+      "avaliado": false,
+      "descricao": "Explore as montanhas geladas de Skyrim como o Dovahkiin, o famoso Caçador de Dragões.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/9eb30a7a4c5248978ced57380d5ec4bd.jpg",
+      "destaque": false
+    },
+    {
+      "id": "61",
+      "nome": "Mortal Kombat 9",
+      "desenvolvedor": "NetherRealm Studios",
+      "genero": [
+        "Luta",
+        "Ação"
+      ],
+      "plataformas": "PC, PS3, Xbox 360",
+      "lancamento": "2011",
+      "avaliado": false,
+      "descricao": "Releitura da trilogia clássica com sistema de X-Ray e fatalities brutais.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/654d56ac6e44f52cd190f090672667c3.jpg",
+      "destaque": false
+    },
+    {
+      "id": "62",
+      "nome": "Forza Horizon 1",
+      "desenvolvedor": "Playground Games",
+      "genero": [
+        "Corrida",
+        "Simulação"
+      ],
+      "plataformas": "Xbox 360",
+      "lancamento": "2012",
+      "avaliado": false,
+      "descricao": "Festival de corridas em mundo aberto pelo Colorado com centenas de carros licenciados.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/c43043335d711ee1590cfcba87ed0009.jpg",
+      "destaque": false
+    },
+    {
+      "id": "63",
+      "nome": "F1 Race Stars",
+      "desenvolvedor": "Codemasters",
+      "genero": [
+        "Corrida",
+        "Casual"
+      ],
+      "plataformas": "PC, PS3, Xbox 360, Nintendo 3DS",
+      "lancamento": "2012",
+      "avaliado": false,
+      "descricao": "Versão arcade e divertida da Fórmula 1 com pilotos chibi e pistas fantásticas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/9b8335558c2c16a1e8e02da51b00537b.jpg",
+      "destaque": false
+    },
+    {
+      "id": "64",
+      "nome": "Pou",
+      "desenvolvedor": "Zakeh",
+      "genero": [
+        "Casual",
+        "Simulação"
+      ],
+      "plataformas": "Mobile",
+      "lancamento": "2012",
+      "avaliado": false,
+      "descricao": "Cuide do seu Pou, alimente-o, brinque e personalize-o como quiser.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/36f1057d748e8e77ca14143dbf6610cc.jpg",
+      "destaque": false
+    },
+    {
+      "id": "65",
+      "nome": "Free Fire",
+      "desenvolvedor": "Garena",
+      "genero": [
+        "Battle Royale",
+        "Ação"
+      ],
+      "plataformas": "Mobile",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "Battle royale mobile com 50 jogadores em uma ilha onde apenas um sobrevive.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/3f44321ab5c2aa771922c3e54fd8862e.jpg",
+      "destaque": false
+    },
+    {
+      "id": "66",
+      "nome": "PUBG",
+      "desenvolvedor": "Krafton",
+      "genero": [
+        "Battle Royale",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, Xbox, Mobile",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "O battle royale que popularizou o gênero com realismo e tensão únicos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/13816ba0dd3a36209cbc3cfef265dc7c.jpg",
+      "destaque": false
+    },
+    {
+      "id": "67",
+      "nome": "Clash of Clans",
+      "desenvolvedor": "Supercell",
+      "genero": [
+        "Estratégia",
+        "Tower Defense"
+      ],
+      "plataformas": "Mobile",
+      "lancamento": "2012",
+      "avaliado": false,
+      "descricao": "Construa sua vila, treine tropas e ataque outras aldeias para dominar o clã.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/6ec364fa6e8a743d0b1b89b4aa1cc4b1.jpg",
+      "destaque": false
+    },
+    {
+      "id": "68",
+      "nome": "Candy Crush Saga",
+      "desenvolvedor": "King",
+      "genero": [
+        "Puzzle",
+        "Casual"
+      ],
+      "plataformas": "Mobile, PC",
+      "lancamento": "2012",
+      "avaliado": false,
+      "descricao": "Combine doces coloridos e supere centenas de fases neste puzzle viciante.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/13a46a9755aaf4910265020174fbe66d.jpg",
+      "destaque": false
+    },
+    {
+      "id": "69",
+      "nome": "Subway Surfers",
+      "desenvolvedor": "Kiloo",
+      "genero": [
+        "Endless Runner",
+        "Casual"
+      ],
+      "plataformas": "Mobile",
+      "lancamento": "2012",
+      "avaliado": false,
+      "descricao": "Fuja do inspetor e seu cachorro correndo pelos trilhos do metrô sem parar.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/0a15355d706ea26ec504d8863aae9030.jpg",
+      "destaque": false
+    },
+    {
+      "id": "70",
+      "nome": "Temple Run 2",
+      "desenvolvedor": "Imangi Studios",
+      "genero": [
+        "Endless Runner",
+        "Casual"
+      ],
+      "plataformas": "Mobile",
+      "lancamento": "2013",
+      "avaliado": false,
+      "descricao": "Fuja de macacos monstruosos em cenários deslumbrantes neste corredor infinito.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/8dca08dd9d0ecc1929704d564d126218.jpg",
+      "destaque": false
+    },
+    {
+      "id": "71",
+      "nome": "Plants vs Zombies",
+      "desenvolvedor": "PopCap Games",
+      "genero": [
+        "Tower Defense",
+        "Estratégia"
+      ],
+      "plataformas": "PC, Mobile, PS3, Xbox 360",
+      "lancamento": "2009",
+      "avaliado": false,
+      "descricao": "Defenda sua casa de zumbis usando plantas com poderes especiais.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/d5de2cb856d9e7454df3a017518a470a.jpg",
+      "destaque": false
+    },
+    {
+      "id": "72",
+      "nome": "Angry Birds",
+      "desenvolvedor": "Rovio Entertainment",
+      "genero": [
+        "Puzzle",
+        "Casual"
+      ],
+      "plataformas": "Mobile, PC",
+      "lancamento": "2009",
+      "avaliado": false,
+      "descricao": "Lance pássaros furiosos para destruir as estruturas dos porcos verdes.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/f28f9ee41ab19badef1ebf0e3ca129fe.jpg",
+      "destaque": false
+    },
+    {
+      "id": "73",
+      "nome": "Roblox",
+      "desenvolvedor": "Roblox Corporation",
+      "genero": [
+        "Sandbox",
+        "Multijogador"
+      ],
+      "plataformas": "PC, Mobile, Xbox",
+      "lancamento": "2006",
+      "avaliado": false,
+      "descricao": "Plataforma de jogos criados por usuários com experiências infinitas e multijogador.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/3e1b8376c1ada60df30ccce457aee397.jpg",
+      "destaque": false
+    },
+    {
+      "id": "74",
+      "nome": "FIFA Street",
+      "desenvolvedor": "EA Sports",
+      "genero": [
+        "Esporte",
+        "Ação"
+      ],
+      "plataformas": "PC, PS3, Xbox 360",
+      "lancamento": "2012",
+      "avaliado": false,
+      "descricao": "Futebol de rua estiloso com dribles humilhantes e partidas frenéticas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/fc81b42f320efec274d758be937d2b40.jpg",
+      "destaque": false
+    },
+    {
+      "id": "75",
+      "nome": "Pro Evolution Soccer 6",
+      "desenvolvedor": "Konami",
+      "genero": [
+        "Esporte",
+        "Simulação"
+      ],
+      "plataformas": "PC, PS2, Xbox 360",
+      "lancamento": "2006",
+      "avaliado": false,
+      "descricao": "Um dos melhores PES da história com jogabilidade fluida e modo master clássico.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/69054b3dade80ebd345ca0de53a796fd.jpg",
+      "destaque": false
+    },
+    {
+      "id": "76",
+      "nome": "NBA 2K23",
+      "desenvolvedor": "Visual Concepts",
+      "genero": [
+        "Esporte",
+        "Simulação"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch",
+      "lancamento": "2022",
+      "avaliado": false,
+      "descricao": "Simulação de basquete com modo carreira, MyTeam e o melhor gameplay da série.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/d15675c78093ceda160c650730ed5322.jpg",
+      "destaque": false
+    },
+    {
+      "id": "77",
+      "nome": "WWE 2K23",
+      "desenvolvedor": "Visual Concepts",
+      "genero": [
+        "Esporte",
+        "Luta"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox",
+      "lancamento": "2023",
+      "avaliado": false,
+      "descricao": "Lute com os maiores astros do wrestling em arenas icônicas da WWE.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/a0073e14d13966cc2fea765e121387b9.jpg",
+      "destaque": false
+    },
+    {
+      "id": "78",
+      "nome": "Assassin's Creed Origins",
+      "desenvolvedor": "Ubisoft",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, Xbox",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "A origem dos Assassinos no Egito Antigo com mundo aberto deslumbrante.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/92a5d56731582f082f64d5dbd367c3fc.jpg",
+      "destaque": false
+    },
+    {
+      "id": "79",
+      "nome": "Far Cry 5",
+      "desenvolvedor": "Ubisoft",
+      "genero": [
+        "FPS",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, Xbox",
+      "lancamento": "2018",
+      "avaliado": false,
+      "descricao": "Enfrente uma seita armada no coração de Montana em um mundo aberto explosivo.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/c60b6031ae9ebbef03aa963a21ab7ef9.jpg",
+      "destaque": false
+    },
+    {
+      "id": "80",
+      "nome": "Watch Dogs 2",
+      "desenvolvedor": "Ubisoft",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, Xbox",
+      "lancamento": "2016",
+      "avaliado": false,
+      "descricao": "Hackeie São Francisco inteira como Marcus Holloway em uma aventura criativa.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/bd5da0d67df335a373b1f9c5c276f414.jpg",
+      "destaque": false
+    },
+    {
+      "id": "81",
+      "nome": "Uncharted 4",
+      "desenvolvedor": "Naughty Dog",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, PS5",
+      "lancamento": "2016",
+      "avaliado": false,
+      "descricao": "A última aventura de Nathan Drake em busca do tesouro de Henry Avery.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/6fe386b00d7a58df2ee236b3bf339e6b.jpg",
+      "destaque": false
+    },
+    {
+      "id": "82",
+      "nome": "Horizon Zero Dawn",
+      "desenvolvedor": "Guerrilla Games",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "Caçadora enfrenta máquinas gigantes em um mundo pós-apocalíptico deslumbrante.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/abd673b91e4bb9c556da84c6f6f5d470.jpg",
+      "destaque": false
+    },
+    {
+      "id": "83",
+      "nome": "Ghost of Tsushima",
+      "desenvolvedor": "Sucker Punch Productions",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, PS5",
+      "lancamento": "2020",
+      "avaliado": false,
+      "descricao": "Samurai defende a ilha de Tsushima da invasão mongol em um Japão feudal belíssimo.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/e46c1e3eb965bf6b9d5d3af79d918fce.jpg",
+      "destaque": false
+    },
+    {
+      "id": "84",
+      "nome": "It Takes Two",
+      "desenvolvedor": "Hazelight Studios",
+      "genero": [
+        "Aventura",
+        "Cooperativo"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch",
+      "lancamento": "2021",
+      "avaliado": false,
+      "descricao": "Casal em crise vira pequeno e precisa cooperar em fases criativas para voltar ao normal.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/84d8df6932e202152767f7579f32c613.jpg",
+      "destaque": false
+    },
+    {
+      "id": "85",
+      "nome": "A Way Out",
+      "desenvolvedor": "Hazelight Studios",
+      "genero": [
+        "Ação",
+        "Cooperativo"
+      ],
+      "plataformas": "PC, PS4, Xbox",
+      "lancamento": "2018",
+      "avaliado": false,
+      "descricao": "Dois presos planejam uma fuga épica neste exclusivo cooperativo para dois jogadores.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/f933d5c2b1cf9fd42ec839ef9648bf46.jpg",
+      "destaque": false
+    },
+    {
+      "id": "86",
+      "nome": "Left 4 Dead 2",
+      "desenvolvedor": "Valve",
+      "genero": [
+        "FPS",
+        "Cooperativo"
+      ],
+      "plataformas": "PC, Xbox 360",
+      "lancamento": "2009",
+      "avaliado": false,
+      "descricao": "Quatro sobreviventes enfrentam hordas de zumbis em mapas cooperativos intensos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/248fc45afe6980b6b520b592ff9de696.jpg",
+      "destaque": false
+    },
+    {
+      "id": "87",
+      "nome": "Garry's Mod",
+      "desenvolvedor": "Facepunch Studios",
+      "genero": [
+        "Sandbox",
+        "Casual"
+      ],
+      "plataformas": "PC",
+      "lancamento": "2006",
+      "avaliado": false,
+      "descricao": "Sandbox sem regras onde você pode criar qualquer coisa com física e mods infinitos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/a2a9894ca446f0fe0aac693516c52c4d.jpg",
+      "destaque": false
+    },
+    {
+      "id": "88",
+      "nome": "Age of Empires II",
+      "desenvolvedor": "Ensemble Studios",
+      "genero": [
+        "Estratégia",
+        "RTS"
+      ],
+      "plataformas": "PC",
+      "lancamento": "1999",
+      "avaliado": false,
+      "descricao": "Construa civilizações históricas e conquiste impérios neste RTS atemporal.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/77fb534c73679ddb543437d0b3db77c4.jpg",
+      "destaque": false
+    },
+    {
+      "id": "89",
+      "nome": "StarCraft II",
+      "desenvolvedor": "Blizzard Entertainment",
+      "genero": [
+        "Estratégia",
+        "RTS"
+      ],
+      "plataformas": "PC",
+      "lancamento": "2010",
+      "avaliado": false,
+      "descricao": "Três raças únicas se enfrentam em batalhas estratégicas de alta complexidade.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/d037b7e2852f79738930ce6c850e326e.jpg",
+      "destaque": false
+    },
+    {
+      "id": "90",
+      "nome": "Civilization VI",
+      "desenvolvedor": "Firaxis Games",
+      "genero": [
+        "Estratégia",
+        "Turno"
+      ],
+      "plataformas": "PC, PS4, Xbox, Nintendo Switch, Mobile",
+      "lancamento": "2016",
+      "avaliado": false,
+      "descricao": "Construa uma civilização do zero e leve-a da Pré-História à Era Espacial.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/45f44973af34304f9538a668d7606b7f.jpg",
+      "destaque": false
+    },
+    {
+      "id": "91",
+      "nome": "Slay the Spire",
+      "desenvolvedor": "MegaCrit",
+      "genero": [
+        "Roguelike",
+        "Card Game"
+      ],
+      "plataformas": "PC, PS4, Xbox, Nintendo Switch, Mobile",
+      "lancamento": "2019",
+      "avaliado": false,
+      "descricao": "Monte um deck poderoso e escale uma torre cheia de monstros e escolhas difíceis.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/9ad067558ea2bd2a1239bfa2da998146.jpg",
+      "destaque": false
+    },
+    {
+      "id": "92",
+      "nome": "Undertale",
+      "desenvolvedor": "Toby Fox",
+      "genero": [
+        "RPG",
+        "Indie"
+      ],
+      "plataformas": "PC, PS4, Nintendo Switch",
+      "lancamento": "2015",
+      "avaliado": false,
+      "descricao": "RPG onde você pode vencer todos os inimigos sem matar ninguém, com escolhas marcantes.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/aba1e5182d973f43f2b3fd755f8e2314.jpg",
+      "destaque": false
+    },
+    {
+      "id": "93",
+      "nome": "Disco Elysium",
+      "desenvolvedor": "ZA/UM",
+      "genero": [
+        "RPG",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox",
+      "lancamento": "2019",
+      "avaliado": false,
+      "descricao": "Detetive com amnésia resolve um crime em uma cidade decadente com diálogos ricos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/e17233dc1c4e3457d5a259c06c7eb502.jpg",
+      "destaque": false
+    },
+    {
+      "id": "94",
+      "nome": "Outer Wilds",
+      "desenvolvedor": "Mobius Digital",
+      "genero": [
+        "Aventura",
+        "Exploração"
+      ],
+      "plataformas": "PC, PS4, Xbox",
+      "lancamento": "2019",
+      "avaliado": false,
+      "descricao": "Explore um sistema solar preso em loop de 22 minutos em uma das histórias mais únicas dos games.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/0cbe392496c2a60c81de66f4adac88fb.jpg",
+      "destaque": false
+    },
+    {
+      "id": "95",
+      "nome": "Sea of Thieves",
+      "desenvolvedor": "Rare",
+      "genero": [
+        "Aventura",
+        "Multijogador"
+      ],
+      "plataformas": "PC, Xbox",
+      "lancamento": "2018",
+      "avaliado": false,
+      "descricao": "Seja um pirata, navegue mares abertos, busque tesouros e enfrente outros jogadores.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/272f7c45ef92de836182ac23edca5ef3.jpg",
+      "destaque": false
+    },
+    {
+      "id": "96",
+      "nome": "No Man's Sky",
+      "desenvolvedor": "Hello Games",
+      "genero": [
+        "Aventura",
+        "Exploração"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch",
+      "lancamento": "2016",
+      "avaliado": false,
+      "descricao": "Explore galáxias infinitas, construa bases e sobreviva em planetas alienígenas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/c8d77146931324f4001237a93fe4ba8c.jpg",
+      "destaque": false
+    },
+    {
+      "id": "97",
+      "nome": "Subnautica",
+      "desenvolvedor": "Unknown Worlds Entertainment",
+      "genero": [
+        "Aventura",
+        "Sobrevivência"
+      ],
+      "plataformas": "PC, PS4, Xbox",
+      "lancamento": "2018",
+      "avaliado": false,
+      "descricao": "Sobreviva nas profundezas de um oceano alienígena construindo bases subaquáticas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/ab85e1cac497d5d96978ca6a6a58a2ee.jpg",
+      "destaque": false
+    },
+    {
+      "id": "98",
+      "nome": "Rust",
+      "desenvolvedor": "Facepunch Studios",
+      "genero": [
+        "Sobrevivência",
+        "Multijogador"
+      ],
+      "plataformas": "PC, PS4, Xbox",
+      "lancamento": "2018",
+      "avaliado": false,
+      "descricao": "Sobreviva em um mundo hostil coletando recursos, construindo bases e enfrentando outros jogadores.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/22c9fb3c8efd34dfb32c8cbf21ffb3d5.jpg",
+      "destaque": false
+    },
+    {
+      "id": "99",
+      "nome": "ARK: Survival Evolved",
+      "desenvolvedor": "Studio Wildcard",
+      "genero": [
+        "Sobrevivência",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, Xbox, Nintendo Switch, Mobile",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "Sobreviva em uma ilha prehistórica dominada por dinossauros que você pode domar.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/2fb88ee97a699cbd93cb7f3859951f69.jpg",
+      "destaque": false
+    },
+    {
+      "id": "100",
+      "nome": "Palworld",
+      "desenvolvedor": "Pocketpair",
+      "genero": [
+        "Aventura",
+        "Sobrevivência"
+      ],
+      "plataformas": "PC, Xbox",
+      "lancamento": "2024",
+      "avaliado": false,
+      "descricao": "Capture criaturas chamadas Pals, construa bases e sobreviva em um mundo aberto.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/d0c2b1e87b18968832aec662ff2889dd.jpg",
+      "destaque": false
+    },
+    {
+      "id": "101",
+      "nome": "Metal Gear Solid V: The Phantom Pain",
+      "desenvolvedor": "Kojima Productions",
+      "genero": [
+        "Ação",
+        "Stealth"
+      ],
+      "plataformas": "PC, PS3, PS4, Xbox 360, Xbox One",
+      "lancamento": "2015",
+      "avaliado": false,
+      "descricao": "Infiltração em mundo aberto com liberdade total de abordagem e missões militares.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/727d89c97ccaa39b9f2b848bdce6aca5.jpg",
+      "destaque": false
+    },
+    {
+      "id": "102",
+      "nome": "Metal Gear Solid 3: Snake Eater",
+      "desenvolvedor": "Konami",
+      "genero": [
+        "Ação",
+        "Stealth"
+      ],
+      "plataformas": "PS2, PS3, Xbox 360, Nintendo 3DS",
+      "lancamento": "2004",
+      "avaliado": false,
+      "descricao": "A origem de Big Boss em uma missão de espionagem durante a Guerra Fria.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/d56cee0a10eb9f1a7a969a0fd6937c13.jpg",
+      "destaque": false
+    },
+    {
+      "id": "103",
+      "nome": "Resident Evil 2",
+      "desenvolvedor": "Capcom",
+      "genero": [
+        "Survival Horror",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox",
+      "lancamento": "2019",
+      "avaliado": false,
+      "descricao": "Leon e Claire enfrentam o caos causado por zumbis em Raccoon City.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/fb5b3b5d234aa718062e3b4f6c826e23.jpg",
+      "destaque": false
+    },
+    {
+      "id": "104",
+      "nome": "Resident Evil Village",
+      "desenvolvedor": "Capcom",
+      "genero": [
+        "Survival Horror",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox",
+      "lancamento": "2021",
+      "avaliado": false,
+      "descricao": "Ethan Winters enfrenta criaturas assustadoras em uma vila misteriosa.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/eaf686eb29341fa99d452a595f35714d.jpg",
+      "destaque": false
+    },
+    {
+      "id": "105",
+      "nome": "Silent Hill 2",
+      "desenvolvedor": "Konami",
+      "genero": [
+        "Survival Horror",
+        "Psicológico"
+      ],
+      "plataformas": "PS2, PC, PS5",
+      "lancamento": "2001",
+      "avaliado": false,
+      "descricao": "Um clássico do terror psicológico sobre culpa, perda e pesadelos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/b9c7994af9dd5f0684c53371e91444a8.jpg",
+      "destaque": false
+    },
+    {
+      "id": "106",
+      "nome": "Bloodborne",
+      "desenvolvedor": "FromSoftware",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PS4",
+      "lancamento": "2015",
+      "avaliado": false,
+      "descricao": "Combate agressivo e atmosfera gótica em uma cidade dominada por monstros.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/021399af062379408df9c358a1a83cdb.jpg",
+      "destaque": false
+    },
+    {
+      "id": "107",
+      "nome": "Demon's Souls",
+      "desenvolvedor": "FromSoftware",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PS3, PS5",
+      "lancamento": "2009",
+      "avaliado": false,
+      "descricao": "O jogo que iniciou a fórmula Souls com desafios intensos e exploração sombria.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/f80afec6b887f5f8a5c7ca6bdb08a769.jpg",
+      "destaque": false
+    },
+    {
+      "id": "108",
+      "nome": "Dark Souls",
+      "desenvolvedor": "FromSoftware",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS3, PS4, Xbox 360, Xbox One",
+      "lancamento": "2011",
+      "avaliado": false,
+      "descricao": "Aventura desafiadora em Lordran com chefes memoráveis e exploração profunda.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/e1a19c58affd8e8794f8bd8de6309b77.png",
+      "destaque": false
+    },
+    {
+      "id": "109",
+      "nome": "Dark Souls II",
+      "desenvolvedor": "FromSoftware",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS3, PS4, Xbox 360, Xbox One",
+      "lancamento": "2014",
+      "avaliado": false,
+      "descricao": "Continuação da série Souls com novos reinos, inimigos e desafios.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/d59d05e1996ea87ea0a2bbe19edb53c6.jpg",
+      "destaque": false
+    },
+    {
+      "id": "110",
+      "nome": "Monster Hunter: World",
+      "desenvolvedor": "Capcom",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, Xbox One",
+      "lancamento": "2018",
+      "avaliado": false,
+      "descricao": "Caçe monstros gigantes, crie equipamentos e explore ecossistemas vivos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/4b3dd8900b9635955aeefd0d8e5e3da5.jpg",
+      "destaque": false
+    },
+    {
+      "id": "111",
+      "nome": "Monster Hunter Rise",
+      "desenvolvedor": "Capcom",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, Nintendo Switch, PS4, PS5, Xbox",
+      "lancamento": "2021",
+      "avaliado": false,
+      "descricao": "Aventura de caça com movimentação ágil e monstros inéditos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/8bf8fcf5c5ca2ee3d0e9cffc84b9ef1f.jpg",
+      "destaque": false
+    },
+    {
+      "id": "112",
+      "nome": "Final Fantasy VII Remake",
+      "desenvolvedor": "Square Enix",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, PS5",
+      "lancamento": "2020",
+      "avaliado": false,
+      "descricao": "Nova versão de um dos RPGs mais importantes da história.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/2d2a62f0f4b1f5b7c40d4324e309f39c.jpg",
+      "destaque": false
+    },
+    {
+      "id": "113",
+      "nome": "Final Fantasy XV",
+      "desenvolvedor": "Square Enix",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, Xbox One",
+      "lancamento": "2016",
+      "avaliado": false,
+      "descricao": "Uma jornada de amizade, realeza e batalhas em um vasto mundo aberto.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/8c838804a40f42b5e488e1eea3b90bb0.jpg",
+      "destaque": false
+    },
+    {
+      "id": "114",
+      "nome": "Naruto Shippuden: Ultimate Ninja Storm 4",
+      "desenvolvedor": "CyberConnect2",
+      "genero": [
+        "Luta",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, Xbox One",
+      "lancamento": "2016",
+      "avaliado": false,
+      "descricao": "Batalhas cinematográficas do universo Naruto com combates rápidos, ninjutsu e modo história da Quarta Guerra Ninja.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/5bab3d30b59cbfa316cc0f6d9f8e6ac7.jpg",
+      "destaque": false
+    },
+    {
+      "id": "115",
+      "nome": "Persona 5 Royal",
+      "desenvolvedor": "Atlus",
+      "genero": [
+        "RPG",
+        "Turno"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch",
+      "lancamento": "2019",
+      "avaliado": false,
+      "descricao": "Estudantes com poderes especiais enfrentam corrupção em um RPG estiloso.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/78b22a52a1e53b0d2e27e6b40569793a.jpg",
+      "destaque": false
+    },
+    {
+      "id": "116",
+      "nome": "Yakuza 0",
+      "desenvolvedor": "Ryu Ga Gotoku Studio",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "PC, PS4, Xbox",
+      "lancamento": "2015",
+      "avaliado": false,
+      "descricao": "Drama criminal japonês com combate, história intensa e minigames variados.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/03435e70b2d275b16191f12f3b41df2f.jpg",
+      "destaque": false
+    },
+    {
+      "id": "117",
+      "nome": "NieR: Automata",
+      "desenvolvedor": "PlatinumGames",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, Xbox, Nintendo Switch",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "Androides lutam contra máquinas em uma história filosófica e emocionante.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/b8bd793c27adcd142330dcc0828672cc.jpg",
+      "destaque": false
+    },
+    {
+      "id": "118",
+      "nome": "Devil May Cry 5",
+      "desenvolvedor": "Capcom",
+      "genero": [
+        "Ação",
+        "Hack and Slash"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox",
+      "lancamento": "2019",
+      "avaliado": false,
+      "descricao": "Combate estiloso contra demônios com combos rápidos e espetaculares.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/84bac0d19371a626d1ec02e402b1496c.jpg",
+      "destaque": false
+    },
+    {
+      "id": "119",
+      "nome": "Bayonetta",
+      "desenvolvedor": "PlatinumGames",
+      "genero": [
+        "Ação",
+        "Hack and Slash"
+      ],
+      "plataformas": "PC, PS3, PS4, Xbox 360, Nintendo Switch",
+      "lancamento": "2009",
+      "avaliado": false,
+      "descricao": "Bruxa poderosa enfrenta anjos em combates rápidos e exagerados.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/8cbebba5ae8eb3cb276021b630e21fbb.jpg",
+      "destaque": false
+    },
+    {
+      "id": "120",
+      "nome": "The Walking Dead",
+      "desenvolvedor": "Telltale Games",
+      "genero": [
+        "Aventura",
+        "Narrativo"
+      ],
+      "plataformas": "PC, PS3, PS4, Xbox, Mobile",
+      "lancamento": "2012",
+      "avaliado": false,
+      "descricao": "Uma história emocionante de sobrevivência em um apocalipse zumbi.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/99cc1170ddb810f704d3a308060e614a.jpg",
+      "destaque": false
+    },
+    {
+      "id": "121",
+      "nome": "Counter-Strike: Global Offensive",
+      "desenvolvedor": "Valve",
+      "genero": [
+        "FPS",
+        "Tático"
+      ],
+      "plataformas": "PC",
+      "lancamento": "2012",
+      "avaliado": false,
+      "descricao": "O FPS competitivo que dominou os eSports com partidas entre terroristas e contra-terroristas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/c6a8488de86eddf87c84edf4136a1126.jpg",
+      "destaque": false
+    },
+    {
+      "id": "122",
+      "nome": "Castle Crashers",
+      "desenvolvedor": "The Behemoth",
+      "genero": [
+        "Ação",
+        "Beat 'em up"
+      ],
+      "plataformas": "PC, PS3, PS4, Xbox 360, Xbox One, Nintendo Switch",
+      "lancamento": "2008",
+      "avaliado": false,
+      "descricao": "Cavaleiros coloridos enfrentam monstros em uma aventura cooperativa cheia de humor.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/fb2ccc8e480923a8e8fa9bcffb265967.jpg",
+      "destaque": false
+    },
+    {
+      "id": "123",
+      "nome": "EA Sports FC 25",
+      "desenvolvedor": "EA Sports",
+      "genero": [
+        "Esporte",
+        "Simulação"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch",
+      "lancamento": "2024",
+      "avaliado": false,
+      "descricao": "A nova geração da franquia de futebol da EA com clubes e ligas licenciadas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/d5af34b7d30bbb2974666e95bedc3388.jpg",
+      "destaque": false
+    },
+    {
+      "id": "124",
+      "nome": "Hello Neighbor",
+      "desenvolvedor": "Dynamic Pixels",
+      "genero": [
+        "Terror",
+        "Stealth"
+      ],
+      "plataformas": "PC, PS4, Xbox, Nintendo Switch, Mobile",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "Invada a casa do vizinho e descubra seus segredos enquanto foge de sua inteligência artificial.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/425a042fbdad6e329d578ca763bcda81.jpg",
+      "destaque": false
+    },
+    {
+      "id": "125",
+      "nome": "Hydro Thunder Hurricane",
+      "desenvolvedor": "Vector Unit",
+      "genero": [
+        "Corrida",
+        "Arcade"
+      ],
+      "plataformas": "Xbox 360, PC",
+      "lancamento": "2010",
+      "avaliado": false,
+      "descricao": "Corridas de lanchas em alta velocidade com saltos, atalhos e pistas malucas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/d07ec5ea07081262d33991cea73c964c.jpg",
+      "destaque": false
+    },
+    {
+      "id": "126",
+      "nome": "Brawlhalla",
+      "desenvolvedor": "Blue Mammoth Games",
+      "genero": [
+        "Luta",
+        "Plataforma"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch, Mobile",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "Jogo de luta gratuito inspirado em Smash Bros com dezenas de lendas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/820b5138a91b4a3ef9a7024cbbcc9af9.png",
+      "destaque": false
+    },
+    {
+      "id": "127",
+      "nome": "Fall Guys",
+      "desenvolvedor": "Mediatonic",
+      "genero": [
+        "Battle Royale",
+        "Casual"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch",
+      "lancamento": "2020",
+      "avaliado": false,
+      "descricao": "Compita em desafios malucos e seja o último personagem colorido em pé.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/3ad1b6db876484bd9aa053b9a9da1bd8.jpg",
+      "destaque": false
+    },
+    {
+      "id": "128",
+      "nome": "Brawl Stars",
+      "desenvolvedor": "Supercell",
+      "genero": [
+        "MOBA",
+        "Ação"
+      ],
+      "plataformas": "Mobile",
+      "lancamento": "2018",
+      "avaliado": false,
+      "descricao": "Batalhas rápidas com personagens únicos em diversos modos competitivos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/5266ecb0dd2aff6547fbc0f769922438.jpg",
+      "destaque": false
+    },
+    {
+      "id": "129",
+      "nome": "Cars",
+      "desenvolvedor": "Rainbow Studios",
+      "genero": [
+        "Corrida",
+        "Aventura"
+      ],
+      "plataformas": "PS2, Xbox, GameCube, PC",
+      "lancamento": "2006",
+      "avaliado": false,
+      "descricao": "Aventura baseada no filme Carros acompanhando Relâmpago McQueen em Radiator Springs.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/edc11ad645bab544e01f77d9d4e7cff3.jpg",
+      "destaque": false
+    },
+    {
+      "id": "130",
+      "nome": "Cars: Mater-National Championship",
+      "desenvolvedor": "Rainbow Studios",
+      "genero": [
+        "Corrida",
+        "Aventura"
+      ],
+      "plataformas": "PS2, Xbox 360, Wii, PC",
+      "lancamento": "2007",
+      "avaliado": false,
+      "descricao": "McQueen retorna para competir em um novo campeonato organizado por Mate.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/1255063ff526f008ac3da2e0dcbf6b55.jpg",
+      "destaque": false
+    },
+    {
+      "id": "131",
+      "nome": "Cars Race-O-Rama",
+      "desenvolvedor": "Avalanche Software",
+      "genero": [
+        "Corrida",
+        "Aventura"
+      ],
+      "plataformas": "PS2, PS3, Xbox 360, Wii, PSP",
+      "lancamento": "2009",
+      "avaliado": false,
+      "descricao": "Corridas e personalização de carros em uma nova aventura do universo Carros.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/c366c363151ed607bb2de3605a5eabd7.jpg",
+      "destaque": false
+    },
+    {
+      "id": "132",
+      "nome": "Mario Kart 8 Deluxe",
+      "desenvolvedor": "Nintendo",
+      "genero": [
+        "Corrida",
+        "Arcade"
+      ],
+      "plataformas": "Nintendo Switch",
+      "lancamento": "2017",
+      "avaliado": false,
+      "descricao": "Corridas caóticas com personagens da Nintendo, itens e pistas criativas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/9cd6d894098e748716960bfcf9dbe115.jpg",
+      "destaque": false
+    },
+    {
+      "id": "133",
+      "nome": "Need for Speed Heat",
+      "desenvolvedor": "Ghost Games",
+      "genero": [
+        "Corrida",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, Xbox One",
+      "lancamento": "2019",
+      "avaliado": false,
+      "descricao": "Corra de dia em eventos oficiais e fuja da polícia em corridas ilegais à noite.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/f4ed67f25c69955bae7553ad4cd2ff0d.png",
+      "destaque": false
+    },
+    {
+      "id": "134",
+      "nome": "Forza Horizon 5",
+      "desenvolvedor": "Playground Games",
+      "genero": [
+        "Corrida",
+        "Mundo Aberto"
+      ],
+      "plataformas": "PC, Xbox",
+      "lancamento": "2021",
+      "avaliado": false,
+      "descricao": "Explore o México em um gigantesco festival de corridas com centenas de carros.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/6abd5c03e1414f4600add2d7956bb442.jpg",
+      "destaque": false
+    },
+    {
+      "id": "135",
+      "nome": "Trackmania",
+      "desenvolvedor": "Nadeo",
+      "genero": [
+        "Corrida",
+        "Arcade"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox",
+      "lancamento": "2020",
+      "avaliado": false,
+      "descricao": "Corridas de alta velocidade com pistas impossíveis criadas pela comunidade.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/e79acf85134877fde07685408a1a4d63.jpg",
+      "destaque": false
+    },
+    {
+      "id": "136",
+      "nome": "Grand Theft Auto: San Andreas",
+      "desenvolvedor": "Rockstar Games",
+      "genero": [
+        "Ação",
+        "Mundo Aberto"
+      ],
+      "plataformas": "PC, PS2, PS3, PS4, Xbox, Mobile",
+      "lancamento": "2004",
+      "avaliado": false,
+      "descricao": "A jornada de CJ por Los Santos em um dos jogos mais influentes da história.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/c4e954b93dc03b0f846db4051a1e6d25.jpg",
+      "destaque": false
+    },
+    {
+      "id": "137",
+      "nome": "Grand Theft Auto IV",
+      "desenvolvedor": "Rockstar Games",
+      "genero": [
+        "Ação",
+        "Mundo Aberto"
+      ],
+      "plataformas": "PC, PS3, Xbox 360",
+      "lancamento": "2008",
+      "avaliado": false,
+      "descricao": "Niko Bellic busca uma nova vida em Liberty City em uma história mais realista e sombria.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/f7e560ff0b4ff781bd6d3b2ec442daee.jpg",
+      "destaque": false
+    },
+    {
+      "id": "138",
+      "nome": "Grand Theft Auto: Vice City",
+      "desenvolvedor": "Rockstar Games",
+      "genero": [
+        "Ação",
+        "Mundo Aberto"
+      ],
+      "plataformas": "PC, PS2, PS3, PS4, Mobile",
+      "lancamento": "2002",
+      "avaliado": false,
+      "descricao": "Suba no mundo do crime na cidade inspirada em Miami durante os anos 80.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/4eb6720c6cd70ee9e67ca6e4dc12e3df.jpg",
+      "destaque": false
+    },
+    {
+      "id": "139",
+      "nome": "The Legend of Zelda: Ocarina of Time",
+      "desenvolvedor": "Nintendo",
+      "genero": [
+        "Aventura",
+        "Ação"
+      ],
+      "plataformas": "Nintendo 64, Nintendo 3DS",
+      "lancamento": "1998",
+      "avaliado": false,
+      "descricao": "A aventura de Link que revolucionou os jogos 3D e marcou gerações.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/ed89e6477ff6a465891a5f17f77948ae.jpg",
+      "destaque": false
+    },
+    {
+      "id": "140",
+      "nome": "Slither.io",
+      "desenvolvedor": "Lowtech Studios",
+      "genero": [
+        "Ação",
+        "Multiplayer Online"
+      ],
+      "plataformas": "PC, Mobile, Web",
+      "lancamento": "2016",
+      "avaliado": false,
+      "descricao": "Jogo online onde você controla uma cobra, coleta pontos e tenta crescer o máximo possível sem colidir com outros jogadores.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/c6d48356fbbab8b9ee80f048e4b120d9.jpg",
+      "destaque": false
+    },
+    {
+      "id": "141",
+      "nome": "Super Mario 64",
+      "desenvolvedor": "Nintendo",
+      "genero": [
+        "Plataforma",
+        "Aventura"
+      ],
+      "plataformas": "Nintendo 64",
+      "lancamento": "1996",
+      "avaliado": false,
+      "descricao": "O jogo que definiu os padrões dos jogos de plataforma em 3D.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/f293653ffa5c0e53453463a82401dbec.jpg",
+      "destaque": false
+    },
+    {
+      "id": "142",
+      "nome": "The Last of Us Part II",
+      "desenvolvedor": "Naughty Dog",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "PS4, PS5",
+      "lancamento": "2020",
+      "avaliado": false,
+      "descricao": "Continuação brutal e emocionante da jornada de Ellie em um mundo devastado.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/55655e3296788419699ec577c7a76f6b.jpg",
+      "destaque": false
+    },
+    {
+      "id": "143",
+      "nome": "God of War Ragnarök",
+      "desenvolvedor": "Santa Monica Studio",
+      "genero": [
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": "PS4, PS5, PC",
+      "lancamento": "2022",
+      "avaliado": false,
+      "descricao": "Kratos e Atreus enfrentam o destino e o fim dos deuses nórdicos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/fd93fd1de50e084dd7d3b0b9f6950450.jpg",
+      "destaque": false
+    },
+    {
+      "id": "144",
+      "nome": "Super Smash Bros. Ultimate",
+      "desenvolvedor": "Nintendo",
+      "genero": [
+        "Luta",
+        "Plataforma"
+      ],
+      "plataformas": "Nintendo Switch",
+      "lancamento": "2018",
+      "avaliado": false,
+      "descricao": "O maior crossover da história dos videogames com dezenas de personagens icônicos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/2ef85f2ae5e56041ded26f67e18136be.jpg",
+      "destaque": false
+    },
+    {
+      "id": "145",
+      "nome": "Kinect Adventures!",
+      "desenvolvedor": "Good Science Studio",
+      "genero": [
+        "Casual",
+        "Esporte",
+        "Mini-jogos"
+      ],
+      "plataformas": "Xbox 360",
+      "lancamento": "2010",
+      "avaliado": false,
+      "descricao": "Coletânea de mini-jogos que usa o Kinect para capturar movimentos do corpo inteiro, com desafios cooperativos e divertidos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/86b6198ea46d7d3f3ad28bfa248440f1.jpg",
+      "destaque": false
+    },
+    {
+      "id": "146",
+      "nome": "Wii Sports",
+      "desenvolvedor": "Nintendo",
+      "genero": [
+        "Esporte",
+        "Casual"
+      ],
+      "plataformas": "Nintendo Wii",
+      "lancamento": "2006",
+      "avaliado": false,
+      "descricao": "O fenômeno que popularizou os controles por movimento no mundo inteiro.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/3a896c19916e9bc636708ce9a19a542d.jpg",
+      "destaque": false
+    },
+    {
+      "id": "147",
+      "nome": "Minecraft Dungeons",
+      "desenvolvedor": "Mojang Studios",
+      "genero": [
+        "RPG",
+        "Ação"
+      ],
+      "plataformas": "PC, PS4, Xbox, Nintendo Switch",
+      "lancamento": "2020",
+      "avaliado": false,
+      "descricao": "Uma aventura de exploração de masmorras ambientada no universo de Minecraft.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/83e727ba74a653775d25a777ab709211.jpg",
+      "destaque": false
+    },
+    {
+      "id": "148",
+      "nome": "Five Nights at Freddy's",
+      "desenvolvedor": "Scott Cawthon",
+      "genero": [
+        "Terror",
+        "Sobrevivência"
+      ],
+      "plataformas": "PC, Mobile, PlayStation, Xbox, Nintendo Switch",
+      "lancamento": "2014",
+      "avaliado": false,
+      "descricao": "Sobreviva a noites assustadoras sendo perseguido por animatrônicos assassinos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/c7e30c4f80e9452d40245385c6572936.jpg",
+      "destaque": false
+    },
+    {
+      "id": "149",
+      "nome": "Geometry Dash",
+      "desenvolvedor": "RobTop Games",
+      "genero": [
+        "Plataforma",
+        "Ritmo"
+      ],
+      "plataformas": "PC, Mobile",
+      "lancamento": "2013",
+      "avaliado": false,
+      "descricao": "Desafie seus reflexos em fases sincronizadas com músicas eletrônicas.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/818d9d1eaede1c656acf1db6a10d9866.jpg",
+      "destaque": false
+    },
+    {
+      "id": "150",
+      "nome": "Castlevania: Symphony of the Night",
+      "desenvolvedor": "Konami",
+      "genero": [
+        "Ação",
+        "Metroidvania"
+      ],
+      "plataformas": "PS1, PSP, Xbox 360, PS4, Mobile",
+      "lancamento": "1997",
+      "avaliado": false,
+      "descricao": "Clássico absoluto que definiu o gênero Metroidvania com exploração, RPG e o castelo de Drácula.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/14c31b2ebc49eaf271d65ff4522eae4e.jpg",
+      "destaque": false
+    },
+    {
+      "id": "151",
+      "nome": "Forza Horizon 6",
+      "desenvolvedor": "Playground Games",
+      "genero": [
+        "Corrida",
+        "Mundo Aberto"
+      ],
+      "plataformas": "PC, Xbox Series X/S, PS5",
+      "lancamento": "2026",
+      "avaliado": false,
+      "descricao": "A mais nova edição da série Forza Horizon, com mundo aberto vibrante, clima dinâmico e centenas de carros licenciados.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/5b8613b547316cf7808db044637edb1c.jpg",
+      "destaque": false
+    },
+    {
+      "id": "152",
+      "nome": "EA Sports FC 26",
+      "desenvolvedor": "EA Vancouver",
+      "genero": [
+        "Esporte",
+        "Simulação"
+      ],
+      "plataformas": "PC, PS5, PS4, Xbox Series X/S, Nintendo Switch",
+      "lancamento": "2025",
+      "avaliado": false,
+      "descricao": "A continuação da franquia de futebol da EA, com mecânicas aprimoradas, novos modos e licenças oficiais de ligas e jogadores.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/8d6927f9e4c3dd1842bbd5110937d2ec.jpg",
+      "destaque": false
+    },
+    {
+      "id": "153",
+      "nome": "Doom: The Dark Ages",
+      "desenvolvedor": "id Software",
+      "genero": [
+        "FPS",
+        "Ação"
+      ],
+      "plataformas": "PC, PS5, Xbox Series X/S",
+      "lancamento": "2025",
+      "avaliado": false,
+      "descricao": "Prequel da série Doom que leva o Doom Slayer para um mundo medieval sombrio cheio de demônios e combate visceral.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/8ea0329e385f393ba78cf71a82c031d9.jpg",
+      "destaque": false
+    },
+    {
+      "id": "154",
+      "nome": "Mortal Kombat 1",
+      "desenvolvedor": "NetherRealm Studios",
+      "genero": [
+        "Luta",
+        "Ação"
+      ],
+      "plataformas": "PC, PS5, Xbox Series X/S, Nintendo Switch",
+      "lancamento": "2023",
+      "avaliado": false,
+      "descricao": "Reinício da icônica série de luta com novo universo, fatalities brutais, Kameos e narrativa cinematográfica.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/02117179f42e459d15318156f08dabdc.jpg",
+      "destaque": false
+    },
+    {
+      "id": "155",
+      "nome": "Supermarket Simulator",
+      "desenvolvedor": "Niche Games",
+      "genero": [
+        "Simulação",
+        "Casual"
+      ],
+      "plataformas": "PC",
+      "lancamento": "2024",
+      "avaliado": false,
+      "descricao": "Gerencie seu próprio supermercado: organize prateleiras, atenda clientes, contrate funcionários e expanda seu negócio.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/b074bde23201f4fa168329239ec3bfa2.jpg",
+      "destaque": false
+    },
+    {
+      "id": "156",
+      "nome": "Pineapple on Pizza",
+      "desenvolvedor": "Nicky Case",
+      "genero": [
+        "Indie",
+        "Casual"
+      ],
+      "plataformas": "PC, Web",
+      "lancamento": "2023",
+      "avaliado": false,
+      "descricao": "Um jogo curto e reflexivo sobre escolhas, amor e a eterna discussão: abacaxi na pizza é bom ou não?",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/b70aa6a82a8b020a9b959be1f5aae014.jpg",
+      "destaque": false
+    },
+    {
+      "id": "157",
+      "nome": "Mecha Chameleon",
+      "desenvolvedor": "Sokpop Collective",
+      "genero": [
+        "Ação",
+        "Indie"
+      ],
+      "plataformas": "PC",
+      "lancamento": "2024",
+      "avaliado": false,
+      "descricao": "Um jogo de ação divertido onde você controla um camaleão mecânico com habilidades de camuflagem e combate.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/3f92ed871317596b755deffd778b0448.jpg",
+      "destaque": false
+    },
+    {
+      "id": "158",
+      "nome": "Overcooked! 2",
+      "desenvolvedor": "Ghost Town Games",
+      "genero": [
+        "Casual",
+        "Cooperativo"
+      ],
+      "plataformas": "PC, PS4, PS5, Xbox, Nintendo Switch",
+      "lancamento": "2018",
+      "avaliado": false,
+      "descricao": "Caos cooperativo na cozinha: prepare pratos, sirva clientes e evite queimar tudo em níveis malucos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/c147cc04c5ac79a251a3f999dcb910ae.jpg",
+      "destaque": false
+    },
+    {
+      "id": "159",
+      "nome": "PEAK",
+      "desenvolvedor": "Landfall",
+      "genero": [
+        "Aventura",
+        "Multiplayer"
+      ],
+      "plataformas": "PC",
+      "lancamento": "2025",
+      "avaliado": false,
+      "descricao": "Jogo multiplayer de escalada e exploração com física caótica e momentos hilários entre amigos.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/b53b8b48c4b228b070851d52800bb9e1.jpg",
+      "destaque": false
+    },
+    {
+      "id": "160",
+      "nome": "Hollow Knight: Silksong",
+      "desenvolvedor": "Team Cherry",
+      "genero": [
+        "Ação",
+        "Metroidvania"
+      ],
+      "plataformas": "PC, PS5, Xbox Series X/S, Nintendo Switch",
+      "lancamento": "2025",
+      "avaliado": false,
+      "descricao": "A aguardada sequência de Hollow Knight. Controle Hornet em um novo reino infestado de insetos e desafios.",
+      "thumbnail": "https://cdn2.steamgriddb.com/thumb/352b19056ce934568b956d68cbcde3b5.jpg",
+      "destaque": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
